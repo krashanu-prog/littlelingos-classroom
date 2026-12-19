@@ -102,6 +102,7 @@ exec(open(W+'debrep_patch.py').read())
 exec(open(W+'piptts_patch.py').read())
 exec(open(W+'sales_patch.py').read())
 exec(open(W+'polish_patch.py').read())
+exec(open(W+'wrap_patch.py').read())
 # drop the claude-only meta
 R('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 
